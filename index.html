@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan Perawatan Kulit & Rambut</title>
+    <style>
+        * {margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif;}
+        body {background:#fde7ef; color:#555; line-height:1.7; padding-bottom:2rem;}
+        header {background:linear-gradient(135deg,#f8c8dc,#fde7ef); padding:2rem; text-align:center; position:relative;}
+        header h1 {color:#d81b60; font-size:1.8rem; margin-bottom:0.5rem;}
+        .author-top {position:absolute; bottom:10px; right:20px; font-size:0.8rem; color:#d81b60; font-weight:bold;}
+        nav {background:#fff; padding:0.8rem; text-align:center; position:sticky; top:0; z-index:99;}
+        nav a {color:#d81b60; font-weight:bold; margin:0 0.7rem; text-decoration:none; font-size:0.9rem;}
+        nav a:hover {text-decoration:underline;}
+        .wadah {max-width:1100px; margin:1.5rem auto; padding:0 1rem;}
+        section {background:#fff; border-radius:15px; padding:1.5rem; margin-bottom:2rem; box-shadow:0 4px 12px rgba(216,27,96,0.1);}
+        h2 {color:#d81b60; margin-bottom:1.2rem; padding-bottom:0.5rem; border-bottom:2px solid #fde7ef; font-size:1.4rem;}
+        .grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:1.2rem;}
+        .kartu {background:#fdf6f9; border-radius:12px; padding:1.2rem; border-left:4px solid #f8c8dc;}
+        .kartu h3 {color:#d81b60; margin-bottom:0.7rem; font-size:1.1rem;}
+        .penyebab {background:#fff3f8; padding:0.7rem; border-radius:8px; margin:0.5rem 0; font-size:0.9rem;}
+        .bagian {margin-top:0.8rem; padding-top:0.7rem; border-top:1px dashed #f0c8d8; font-size:0.9rem;}
+        .bagian strong {color:#d81b60; display:block; margin-bottom:0.3rem;}
+        .larangan {background:#ffcdd2; padding:0.7rem; border-radius:8px; margin-top:0.8rem;}
+        .langkah {display:flex; gap:1rem; flex-wrap:wrap; margin-top:1rem;}
+        .kolom {flex:1; min-width:260px; background:#fdf6f9; padding:1rem; border-radius:10px;}
+        .kolom h4 {color:#d81b60; text-align:center; margin-bottom:0.7rem;}
+        .kolom ol {padding-left:1.3rem; font-size:0.9rem;}
+
+        /* BAGIAN TANYA JAWAB DIPERMUDAH KHUSUS */
+        #kotak-input {width:100%; min-height:100px; padding:1rem; border:2px solid #f8c8dc; border-radius:10px; font-size:1rem; margin:1rem 0; outline:none;}
+        #kotak-input:focus {border-color:#d81b60;}
+        #tombol-kirim {width:100%; padding:1rem; background:#d81b60; color:white; border:none; border-radius:10px; font-size:1rem; font-weight:bold; cursor:pointer;}
+        #tombol-kirim:hover {background:#c2185b;}
+        #daftar-jawaban {margin-top:1.5rem; display:flex; flex-direction:column; gap:1rem;}
+        .tanya {background:#fde7ef; padding:1rem; border-radius:10px 10px 10px 0; border-left:4px solid #d81b60;}
+        .jawab {background:#d4edda; padding:1rem; border-radius:10px 10px 0 10px; border-left:4px solid #28a745;}
+        footer {text-align:center; padding:1.5rem; background:#f8c8dc; color:white; margin-top:1rem; position:relative;}
+        .author-bottom {position:absolute; bottom:10px; right:20px; font-size:0.8rem; color:#d81b60; font-weight:bold;}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌸 Panduan Perawatan Kulit & Rambut</h1>
+        <p>Penjelasan mudah, produk ada di Indonesia, dan bisa tanya langsung</p>
+        <div class="author-top">by: Berliana Aulia Situmorang</div>
+    </header>
+
+    <nav>
+        <a href="#rutin">Urutan Rawat</a>
+        <a href="#wajah">Masalah Wajah</a>
+        <a href="#rambut">Masalah Rambut</a>
+        <a href="#tanya">Tanya Saya</a>
+    </nav>
+
+    <div class="wadah">
+        <section id="rutin">
+            <h2>📅 Urutan Perawatan Pagi & Malam</h2>
+            <div class="langkah">
+                <div class="kolom">
+                    <h4>☀️ Pagi Hari</h4>
+                    <ol>
+                        <li>Bersihkan wajah dengan sabun lembut</li>
+                        <li>Toner (jika pakai)</li>
+                        <li>Serum</li>
+                        <li>Pelembap</li>
+                        <li><strong>Wajib Sunscreen</strong></li>
+                    </ol>
+                </div>
+                <div class="kolom">
+                    <h4>🌙 Malam Hari</h4>
+                    <ol>
+                        <li>Bersihkan bedak & kotoran sampai bersih</li>
+                        <li>Bersihkan sel kulit mati (2-3 hari sekali)</li>
+                        <li>Toner</li>
+                        <li>Serum/obat jerawat</li>
+                        <li>Pelembap</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section id="wajah">
+            <h2>✨ Masalah Wajah & Solusi</h2>
+            <div class="grid">
+                <div class="kartu">
+                    <h3>😟 Wajah Berjerawat</h3>
+                    <div class="penyebab"><strong>Kenapa?</strong> Pori tersumbat minyak/sel kulit mati, lalu kena bakteri. Bisa karena hormon, stres, atau sering pegang wajah kotor.</div>
+                    <div class="bagian"><strong>Produk Rekomendasi:</strong> Wardah Acnederm, Somethinc Salicylic Serum, Scarlett Acne Cream, Hada Labo Moisturizer Ringan</div>
+                    <div class="bagian"><strong>Cara Pakai:</strong> Gosok pelan saja, jangan ditekan. Pakai serum tipis, lalu tutup pelembap.</div>
+                    <div class="larangan"><strong>❌ Jangan:</strong> Pencet jerawat paksa, pakai bedak tebal, gonta-ganti produk cepat.</div>
+                </div>
+                <div class="kartu">
+                    <h3>🕳️ Pori-pori Terlihat Besar</h3>
+                    <div class="penyebab"><strong>Kenapa?</strong> Ini lubang alami kulit, tidak bisa hilang total. Terlihat besar karena minyak berlebih, kulit kendur, atau jarang pakai pelindung matahari.</div>
+                    <div class="bagian"><strong>Produk Rekomendasi:</strong> Skintific Niacinamide Serum, Cetaphil Sabun, Azarine Sunscreen, Wardah Crystal Essence</div>
+                    <div class="larangan"><strong>❌ Jangan:</strong> Pakai pembersih alkohol keras, pakai masker tarik terlalu sering.</div>
+                </div>
+                <div class="kartu">
+                    <h3>⚫ Komedo Hitam/Putih</h3>
+                    <div class="penyebab"><strong>Kenapa?</strong> Minyak dan sel kulit mati menumpuk di pori. Kalau kena udara jadi hitam, kalau tertutup jadi putih.</div>
+                    <div class="bagian"><strong>Produk Rekomendasi:</strong> Senka Whip, The Originote BHA Serum, Innisfree Masker Lumpur, Wardah Exfoliating Toner</div>
+                </div>
+                <div class="kartu">
+                    <h3>🐔 Kulit Seperti Ayam</h3>
+                    <div class="penyebab"><strong>Kenapa?</strong> Sel kulit mati menumpuk menyumbat akar rambut. Biasanya keturunan atau kulit terlalu kering.</div>
+                    <div class="bagian"><strong>Produk Rekomendasi:</strong> CeraVe Sabun, Vaseline Gluta-Hya, Skintific Ceramide, Bio Oil</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="rambut">
+            <h2>💇‍♀️ Masalah Rambut & Solusi</h2>
+            <div class="grid">
+                <div class="kartu"><h3>✨ Halus & Lembut</h3><div class="penyebab">Karena sering dipanaskan catok/pengering atau jarang nutrisi.</div><div class="bagian"><strong>Produk:</strong> Makarizo Masker, Ellips Vitamin, Pantene Smooth</div></div>
+                <div class="kartu"><h3>💪 Lebih Tebal</h3><div class="penyebab">Akar lemah, kurang protein, atau keramas tiap hari.</div><div class="bagian"><strong>Produk:</strong> Natur Sampo Penumbuh, Minyak Kemiri, Rudy Tonic</div></div>
+                <div class="kartu"><h3>🧶 Tidak Kusut</h3><div class="bagian"><strong>Produk:</strong> Makarizo Leave-in, Sunsilk Soft</div></div>
+                <div class="kartu"><h3>🛑 Tidak Rontok</h3><div class="penyebab">Stres, kurang tidur, ikat terlalu kencang, kurang gizi.</div><div class="bagian"><strong>Produk:</strong> Lab on Hair Anti Fall, L'Oreal Serum, Minyak Kemiri</div></div>
+                <div class="kartu"><h3>🌸 Selalu Wangi</h3><div class="bagian"><strong>Produk:</strong> Pantene Perfume, Sunsilk Hijab Fresh, Makarizo Parfum</div></div>
+                <div class="kartu"><h3>💧 Tidak Lepek & Kentobean</h3><div class="penyebab">Minyak kepala berlebih, atau kondisioner kena kulit kepala.</div><div class="bagian"><strong>Produk:</strong> Clear Women, Batiste Sampo Kering</div></div>
+                <div class="kartu"><h3>😣 Gatal Tanpa Kutu/Ketombe</h3><div class="penyebab">Kulit kepala kering, sisa sampo tertinggal, atau alergi pewangi.</div><div class="bagian"><strong>Produk:</strong> Natur Aloe Vera Sampo, Selsun Mild, Mustika Ratu Minyak Kemiri</div></div>
+            </div>
+        </section>
+
+        <section id="tanya">
+            <h2>💬 Tanya Langsung Di Sini!</h2>
+            <p>Tulis apa yang kamu rasakan, lalu tekan tombol kirim. Jawaban akan muncul di bawah ya:</p>
+            <textarea id="kotak-input" placeholder="Contoh: Kenapa jerawat saya tidak sembuh? Atau kenapa kepala saya gatal?"></textarea>
+            <button id="tombol-kirim" onclick="prosesPertanyaan()">📤 Kirim Pertanyaan Saya</button>
+            <div id="daftar-jawaban"></div>
+        </section>
+    </div>
+
+    <footer>
+        <p>🌷 Semoga sehat dan cantik selalu ya! 🌷</p>
+        <div class="author-bottom">by: Berliana Aulia Situmorang</div>
+    </footer>
+
+    <script>
+        // FUNGSI INI DIPASTIKAN BERJALAN
+        function prosesPertanyaan() {
+            const input = document.getElementById('kotak-input');
+            const daftar = document.getElementById('daftar-jawaban');
+            const teks = input.value.trim();
+
+            if (teks === '') {
+                const pesan = document.createElement('div');
+                pesan.className = 'jawab';
+                pesan.innerHTML = '<strong>Pesan:</strong> Silakan tulis pertanyaanmu dulu ya!';
+                daftar.appendChild(pesan);
+                return;
+            }
+
+            // Tampil pertanyaan
+            const tanyaBaru = document.createElement('div');
+            tanyaBaru.className = 'tanya';
+            tanyaBaru.innerHTML = '<strong>Pertanyaanmu:</strong> ' + teks;
+            daftar.appendChild(tanyaBaru);
+
+            // Buat jawaban
+            let jawabannya = '';
+            const kecil = teks.toLowerCase();
+
+            if (kecil.includes('jerawat')) jawabannya = 'Jerawat muncul karena pori tersumbat minyak, sel kulit mati, dan bakteri. Bisa juga dipicu hormon, stres, atau sering pegang wajah kotor. Pakai produk yang cocok dan jangan dipencet ya.';
+            else if (kecil.includes('rontok')) jawabannya = 'Rambut rontok 50-100 helai sehari itu wajar. Kalau lebih banyak, biasanya karena stres, kurang makan protein, ikat terlalu kencang, atau kurang tidur.';
+            else if (kecil.includes('gatal') && kecil.includes('kepala')) jawabannya = 'Gatal tanpa kutu/ketombe biasanya karena kulit kepala kering, sisa sampo tidak bersih, atau alergi pewangi produk yang kamu pakai.';
+            else if (kecil.includes('pori')) jawabannya = 'Pori-pori adalah lubang alami kulit, jadi tidak bisa dihilangkan total. Bisa terlihat lebih halus dengan menjaga kebersihan dan selalu pakai pelindung matahari.';
+            else if (kecil.includes('komedo')) jawabannya = 'Komedo muncul karena minyak dan sel kulit mati menumpuk. Harus dibersihkan rutin, karena kulit akan terus memproduksi minyak setiap hari.';
+            else jawabannya = 'Terima kasih sudah bertanya! Masalah kulit dan rambut butuh waktu untuk sembuh. Kalau sangat mengganggu, sebaiknya periksa ke dokter kulit ya.';
+
+            // Tampil jawaban
+            const jawabBaru = document.createElement('div');
+            jawabBaru.className = 'jawab';
+            jawabBaru.innerHTML = '<strong>Jawaban:</strong> ' + jawabannya;
+            daftar.appendChild(jawabBaru);
+
+            // Kosongkan kolom
+            input.value = '';
+
+            // Turun ke bawah
+            jawabBaru.scrollIntoView({behavior:'smooth'});
+        }
+    </script>
+</body>
+</html>
